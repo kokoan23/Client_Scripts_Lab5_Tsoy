@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Каталог товаров</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Каталог товаров</h1>
+      <p class="description">Найдите товары по названию или выберите категорию.</p>
+    </header>
+
+    <section class="controls" aria-label="Поиск и фильтры">
+      <div class="field">
+        <label for="search">Поиск по названию</label>
+        <input id="search" type="search" placeholder="Например, блокнот" autocomplete="off">
+      </div>
+      <div class="field">
+        <label for="category">Категория</label>
+        <select id="category">
+          <option value="all">Все</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="sort">Сортировка по цене</label>
+        <select id="sort">
+          <option value="asc">Сначала дешевле</option>
+          <option value="desc">Сначала дороже</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="results-heading">
+        <h2 id="results-title">Товары</h2>
+        <p id="results-count" aria-live="polite"></p>
+      </div>
+      <div id="product-list" class="product-list"></div>
+      <p id="empty-message" class="empty-message" role="status" hidden>Товары не найдены</p>
+    </section>
+  </main>
+</body>
+</html>
